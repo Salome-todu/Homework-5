@@ -1,5 +1,6 @@
 .header{
     position: sticky;
+    z-index: 5;
     top:0;
     left:0;
     padding:20px 48px;
@@ -23,9 +24,6 @@
     display: inline-block;
 }
 
-.main{
-    position: relative; 
-}
 
 .main-content{
     position: absolute;
@@ -65,16 +63,83 @@
 .section-2{
     border: 2px solid blue;
      width: 1320px;
+     height: 505px;
      margin: 60px 300px;
 }
 
 .section-2-title{
     color: #05073C;
-    size: 30px;
+    font-size: 30px;
 }
 
 .see-all{
     color: #05073C;
-    size: 15px;
+    font-size: 15px;
     text-decoration: none;
+}
+
+.cities{
+    top: 100px;
+     text-align: center;
+
+}
+
+.img2{
+    /* position: relative; */
+}
+.paris{
+    text-decoration: none;
+     text-align: center;
+    size: 16px;
+    color: #FFFFFF;
+    position: absolute;
+}
+
+.singapore{
+    text-decoration: none;
+    size: 16px;
+    color: #FFFFFF;
+    position: absolute;
+}
+
+.roma{
+    text-decoration: none;
+    size: 16px;
+    color: #FFFFFF;
+    position: absolute;
+}
+
+.bangkok{
+    text-decoration: none;
+    size: 16px;
+    color: #FFFFFF;
+    position: absolute;
+}
+
+.bali{
+    text-decoration: none;
+    size: 16px;
+    color: #FFFFFF;
+    position: absolute;
+}
+
+.phuket{
+    text-decoration: none;
+    size: 16px;
+    color: #FFFFFF;
+    position: absolute;
+}
+
+.tokyo{
+    text-decoration: none;
+    size: 16px;
+    color: #FFFFFF;
+    position: absolute;
+}
+
+.cappadocia{
+    text-decoration: none;
+    size: 16px;
+    color: #FFFFFF;
+    position: absolute;
 }
