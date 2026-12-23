@@ -24,22 +24,21 @@
 }
 
 .main{
-    position: relative;
-    display: flex;
-    text-align: center;
-    padding: 33px 33px;
+    position: relative; 
 }
 
 .main-content{
-    position: relative;
-    width: 100%;
-    margin: auto;
-    margin-top: 208px;
+    position: absolute;
+    width: 629px;
+    text-align: center;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
 }
 
 .img{
-    position: absolute;
-
+    position: relative;
+    width: 100%;
 }
 
 .h1{
@@ -49,6 +48,8 @@
 .p-h1{
     color: #FFFFFF;
     font-size:14px;
+    margin-top: 8px;
+    margin-bottom: 22px;
 }
 
 .start{
@@ -59,4 +60,21 @@
     font-size: 14px;
     padding: 10px;
     display: inline-block;
+}
+
+.section-2{
+    border: 2px solid blue;
+     width: 1320px;
+     margin: 60px 300px;
+}
+
+.section-2-title{
+    color: #05073C;
+    size: 30px;
+}
+
+.see-all{
+    color: #05073C;
+    size: 15px;
+    text-decoration: none;
 }
